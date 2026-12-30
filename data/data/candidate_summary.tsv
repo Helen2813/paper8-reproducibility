@@ -1,0 +1,6 @@
+screen	A	B	direct_flag	identity
+deposited	GSM109824	GSM1256746	1	unverified
+deposited	GSM629722	GSM629735	1	unverified
+deposited	GSM742070	GSM742080	1	unverified
+linked via GSM109824	GSM150220	GSM1256746	0	unverified
+separate RMA	GSM742069	GSM742079	1	unverified

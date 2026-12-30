@@ -1,0 +1,10 @@
+code	query	records	URL
+A	GSE4888	38	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE4888&format=json&pageSize=1000
+B	GSE51981 AND GSE6364	30	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE51981+AND+GSE6364&format=json&pageSize=1000
+C	GSE4888 AND (GSE51981 OR GSE6364)	16	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE4888+AND+%28GSE51981+OR+GSE6364%29&format=json&pageSize=1000
+D	GSE6364	68	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE6364&format=json&pageSize=1000
+E	GSE51981	107	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE51981&format=json&pageSize=1000
+link1	GSE4888 AND GSE6364	14	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE4888+AND+GSE6364&format=json&pageSize=1000
+link2	GSE4888 AND GSE51981	6	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=GSE4888+AND+GSE51981&format=json&pageSize=1000
+variant	"(""GSE 4888"" OR ""GSE-4888"") AND (GSE6364 OR GSE51981 OR ""GSE 6364"" OR ""GSE 51981"")"	1	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22GSE+4888%22+OR+%22GSE-4888%22%29+AND+%28GSE6364+OR+GSE51981+OR+%22GSE+6364%22+OR+%22GSE+51981%22%29&format=json&pageSize=1000
+link	"DOI:""10.1016/j.jri.2021.103307"""	1	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI%3A%2210.1016%2Fj.jri.2021.103307%22&format=json&pageSize=1000

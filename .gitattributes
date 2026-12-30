@@ -1,0 +1,2 @@
+# Preserve byte-exact manifests across platforms, including original TSV line endings.
+* -text

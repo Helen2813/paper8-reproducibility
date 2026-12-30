@@ -1,0 +1,5 @@
+panel	fit	n	repository_correct	reconstruction_correct	agreement	discordant
+core270	pooled	37	35	35	37	
+core270	by_phase	37	37	35	35	GSM150190;GSM150192
+all990	pooled	37	37	37	37	
+all990	by_phase	37	37	37	37	

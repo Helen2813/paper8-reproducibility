@@ -1,0 +1,24 @@
+# Local work files, external data and outputs
+.DS_Store
+__pycache__/
+*.pyc
+*.CEL
+*.cel
+*.gz
+*.tar
+*.zip
+*.rds
+*.RData
+.Rhistory
+.venv/
+.env
+.env.*
+/add/intensity.tsv
+/add/external_five.tsv
+/add/deposited_predictions.tsv
+/add/deposited_features.tsv
+/add/deposited_R_session.txt
+/add/designs.tsv
+/work/
+/reports/
+/private_inputs/

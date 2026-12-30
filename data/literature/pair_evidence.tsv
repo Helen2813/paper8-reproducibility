@@ -1,0 +1,299 @@
+set	scope	group_id	GSM_A	GSM_B	evidence
+12_Table_2.XLSX	immune list	L17	GSM150191	GSM1256655	identical_file
+12_Table_2.XLSX	immune list	L18	GSM150193	GSM1256660	identical_file
+12_Table_2.XLSX	immune list	L20	GSM150195	GSM1256664	identical_file
+12_Table_2.XLSX	immune list	L22	GSM150203	GSM1256653	identical_file
+12_Table_2.XLSX	immune list	L27	GSM150212	GSM1256656	identical_file
+12_Table_2.XLSX	immune list	L29	GSM150214	GSM1256659	identical_file
+12_Table_2.XLSX	immune list	L30	GSM150215	GSM1256662	identical_file
+12_Table_2.XLSX	immune list	L31	GSM150216	GSM1256665	identical_file
+12_Table_2.XLSX	immune list	L12	GSM150224	GSM1256766	identical_file
+12_Table_2.XLSX	immune list	L15	GSM150227	GSM1256769	identical_file
+12_Table_3.XLSX	matrix header	L16	GSM150190	GSM1256666	identical_file
+12_Table_3.XLSX	matrix header	L17	GSM150191	GSM1256655	identical_file
+12_Table_3.XLSX	matrix header	L18	GSM150193	GSM1256660	identical_file
+12_Table_3.XLSX	matrix header	L19	GSM150194	GSM1256663	identical_file
+12_Table_3.XLSX	matrix header	L20	GSM150195	GSM1256664	identical_file
+12_Table_3.XLSX	matrix header	L02	GSM150198	GSM1256770	identical_file
+12_Table_3.XLSX	matrix header	L03	GSM150199	GSM1256771	identical_file
+12_Table_3.XLSX	matrix header	L04	GSM150201	GSM1256772	identical_file
+12_Table_3.XLSX	matrix header	L21	GSM150202	GSM1256667	identical_file
+12_Table_3.XLSX	matrix header	L22	GSM150203	GSM1256653	identical_file
+12_Table_3.XLSX	matrix header	L23	GSM150204	GSM1256654	identical_file
+12_Table_3.XLSX	matrix header	L24	GSM150205	GSM1256657	identical_file
+12_Table_3.XLSX	matrix header	L25	GSM150207	GSM1256661	identical_file
+12_Table_3.XLSX	matrix header	L26	GSM150211	GSM1256668	identical_file
+12_Table_3.XLSX	matrix header	L27	GSM150212	GSM1256656	identical_file
+12_Table_3.XLSX	matrix header	L28	GSM150213	GSM1256658	identical_file
+12_Table_3.XLSX	matrix header	L29	GSM150214	GSM1256659	identical_file
+12_Table_3.XLSX	matrix header	L30	GSM150215	GSM1256662	identical_file
+12_Table_3.XLSX	matrix header	L31	GSM150216	GSM1256665	identical_file
+12_Table_3.XLSX	matrix header	L32	GSM150217	GSM1256669	identical_file
+12_Table_3.XLSX	matrix header	L33	GSM150218	GSM1256670	identical_file
+12_Table_3.XLSX	matrix header	L34	GSM150219	GSM1256671	identical_file
+12_Table_3.XLSX	matrix header	L12	GSM150224	GSM1256766	identical_file
+12_Table_3.XLSX	matrix header	L13	GSM150225	GSM1256767	identical_file
+12_Table_3.XLSX	matrix header	L14	GSM150226	GSM1256768	identical_file
+12_Table_3.XLSX	matrix header	L15	GSM150227	GSM1256769	identical_file
+19_Table_3.xlsx	matrix	L16	GSM150190	GSM1256666	identical_file
+19_Table_3.xlsx	matrix	L17	GSM150191	GSM1256655	identical_file
+19_Table_3.xlsx	matrix	L18	GSM150193	GSM1256660	identical_file
+19_Table_3.xlsx	matrix	L19	GSM150194	GSM1256663	identical_file
+19_Table_3.xlsx	matrix	L20	GSM150195	GSM1256664	identical_file
+19_Table_3.xlsx	matrix	L02	GSM150198	GSM1256770	identical_file
+19_Table_3.xlsx	matrix	L03	GSM150199	GSM1256771	identical_file
+19_Table_3.xlsx	matrix	L04	GSM150201	GSM1256772	identical_file
+19_Table_3.xlsx	matrix	L21	GSM150202	GSM1256667	identical_file
+19_Table_3.xlsx	matrix	L22	GSM150203	GSM1256653	identical_file
+19_Table_3.xlsx	matrix	L23	GSM150204	GSM1256654	identical_file
+19_Table_3.xlsx	matrix	L24	GSM150205	GSM1256657	identical_file
+19_Table_3.xlsx	matrix	L25	GSM150207	GSM1256661	identical_file
+19_Table_3.xlsx	matrix	L26	GSM150211	GSM1256668	identical_file
+19_Table_3.xlsx	matrix	L27	GSM150212	GSM1256656	identical_file
+19_Table_3.xlsx	matrix	L28	GSM150213	GSM1256658	identical_file
+19_Table_3.xlsx	matrix	L29	GSM150214	GSM1256659	identical_file
+19_Table_3.xlsx	matrix	L30	GSM150215	GSM1256662	identical_file
+19_Table_3.xlsx	matrix	L31	GSM150216	GSM1256665	identical_file
+19_Table_3.xlsx	matrix	L32	GSM150217	GSM1256669	identical_file
+19_Table_3.xlsx	matrix	L33	GSM150218	GSM1256670	identical_file
+19_Table_3.xlsx	matrix	L34	GSM150219	GSM1256671	identical_file
+19_Table_3.xlsx	matrix	L12	GSM150224	GSM1256766	identical_file
+19_Table_3.xlsx	matrix	L13	GSM150225	GSM1256767	identical_file
+19_Table_3.xlsx	matrix	L14	GSM150226	GSM1256768	identical_file
+19_Table_3.xlsx	matrix	L15	GSM150227	GSM1256769	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L26	GSM150211	GSM1256668	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L27	GSM150212	GSM1256656	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L28	GSM150213	GSM1256658	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L29	GSM150214	GSM1256659	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L30	GSM150215	GSM1256662	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L31	GSM150216	GSM1256665	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L32	GSM150217	GSM1256669	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L33	GSM150218	GSM1256670	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L34	GSM150219	GSM1256671	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L12	GSM150224	GSM1256766	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L13	GSM150225	GSM1256767	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L14	GSM150226	GSM1256768	identical_file
+26_medi-104-e42816-s001.xlsx	inventory	L15	GSM150227	GSM1256769	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L26	GSM150211	GSM1256668	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L27	GSM150212	GSM1256656	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L28	GSM150213	GSM1256658	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L29	GSM150214	GSM1256659	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L30	GSM150215	GSM1256662	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L31	GSM150216	GSM1256665	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L32	GSM150217	GSM1256669	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L33	GSM150218	GSM1256670	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L34	GSM150219	GSM1256671	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L12	GSM150224	GSM1256766	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L13	GSM150225	GSM1256767	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L14	GSM150226	GSM1256768	identical_file
+26_medi-104-e42816-s004.xlsx	pooled list	L15	GSM150227	GSM1256769	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L16	GSM150190	GSM1256666	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L17	GSM150191	GSM1256655	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L18	GSM150193	GSM1256660	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L19	GSM150194	GSM1256663	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L20	GSM150195	GSM1256664	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L02	GSM150198	GSM1256770	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L03	GSM150199	GSM1256771	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L04	GSM150201	GSM1256772	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L21	GSM150202	GSM1256667	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L22	GSM150203	GSM1256653	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L23	GSM150204	GSM1256654	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L24	GSM150205	GSM1256657	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L25	GSM150207	GSM1256661	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L26	GSM150211	GSM1256668	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L27	GSM150212	GSM1256656	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L28	GSM150213	GSM1256658	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L29	GSM150214	GSM1256659	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L30	GSM150215	GSM1256662	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L31	GSM150216	GSM1256665	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L32	GSM150217	GSM1256669	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L33	GSM150218	GSM1256670	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L34	GSM150219	GSM1256671	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L12	GSM150224	GSM1256766	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L13	GSM150225	GSM1256767	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L14	GSM150226	GSM1256768	identical_file
+8_aging-12-202163-s002.docx	pre-exclusion	L15	GSM150227	GSM1256769	identical_file
+12_stage	stage III-IV	L17	GSM150191	GSM1256655	identical_file
+12_stage	stage III-IV	L18	GSM150193	GSM1256660	identical_file
+12_stage	stage III-IV	L20	GSM150195	GSM1256664	identical_file
+12_stage	stage III-IV	L22	GSM150203	GSM1256653	identical_file
+12_stage	stage III-IV	L26	GSM150211	GSM1256668	identical_file
+12_stage	stage III-IV	L30	GSM150215	GSM1256662	identical_file
+17_immune_vs_full_test	hypothetical test added	L17	GSM150191	GSM1256655	identical_file
+17_immune_vs_full_test	hypothetical test added	L18	GSM150193	GSM1256660	identical_file
+17_immune_vs_full_test	hypothetical test added	L20	GSM150195	GSM1256664	identical_file
+17_immune_vs_full_test	hypothetical test added	L02	GSM150198	GSM1256770	identical_file
+17_immune_vs_full_test	hypothetical test added	L03	GSM150199	GSM1256771	identical_file
+17_immune_vs_full_test	hypothetical test added	L04	GSM150201	GSM1256772	identical_file
+17_immune_vs_full_test	hypothetical test added	L22	GSM150203	GSM1256653	identical_file
+17_immune_vs_full_test	hypothetical test added	L27	GSM150212	GSM1256656	identical_file
+17_immune_vs_full_test	hypothetical test added	L29	GSM150214	GSM1256659	identical_file
+17_immune_vs_full_test	hypothetical test added	L30	GSM150215	GSM1256662	identical_file
+17_immune_vs_full_test	hypothetical test added	L31	GSM150216	GSM1256665	identical_file
+17_immune_vs_full_test	hypothetical test added	L33	GSM150218	GSM1256670	identical_file
+17_immune_vs_full_test	hypothetical test added	L12	GSM150224	GSM1256766	identical_file
+17_immune_vs_full_test	hypothetical test added	L13	GSM150225	GSM1256767	identical_file
+17_immune_vs_full_test	hypothetical test added	L14	GSM150226	GSM1256768	identical_file
+17_immune_vs_full_test	hypothetical test added	L15	GSM150227	GSM1256769	identical_file
+17_case_universe	bound inputs	L16	GSM150190	GSM1256666	identical_file
+17_case_universe	bound inputs	L17	GSM150191	GSM1256655	identical_file
+17_case_universe	bound inputs	L18	GSM150193	GSM1256660	identical_file
+17_case_universe	bound inputs	L19	GSM150194	GSM1256663	identical_file
+17_case_universe	bound inputs	L20	GSM150195	GSM1256664	identical_file
+17_case_universe	bound inputs	L21	GSM150202	GSM1256667	identical_file
+17_case_universe	bound inputs	L22	GSM150203	GSM1256653	identical_file
+17_case_universe	bound inputs	L23	GSM150204	GSM1256654	identical_file
+17_case_universe	bound inputs	L24	GSM150205	GSM1256657	identical_file
+17_case_universe	bound inputs	L25	GSM150207	GSM1256661	identical_file
+17_case_universe	bound inputs	L26	GSM150211	GSM1256668	identical_file
+17_case_universe	bound inputs	L27	GSM150212	GSM1256656	identical_file
+17_case_universe	bound inputs	L28	GSM150213	GSM1256658	identical_file
+17_case_universe	bound inputs	L29	GSM150214	GSM1256659	identical_file
+17_case_universe	bound inputs	L30	GSM150215	GSM1256662	identical_file
+17_case_universe	bound inputs	L31	GSM150216	GSM1256665	identical_file
+17_case_universe	bound inputs	L32	GSM150217	GSM1256669	identical_file
+17_case_universe	bound inputs	L33	GSM150218	GSM1256670	identical_file
+17_case_universe	bound inputs	L34	GSM150219	GSM1256671	identical_file
+19_cases	case subset rule	L16	GSM150190	GSM1256666	identical_file
+19_cases	case subset rule	L17	GSM150191	GSM1256655	identical_file
+19_cases	case subset rule	L18	GSM150193	GSM1256660	identical_file
+19_cases	case subset rule	L19	GSM150194	GSM1256663	identical_file
+19_cases	case subset rule	L20	GSM150195	GSM1256664	identical_file
+19_cases	case subset rule	L21	GSM150202	GSM1256667	identical_file
+19_cases	case subset rule	L22	GSM150203	GSM1256653	identical_file
+19_cases	case subset rule	L23	GSM150204	GSM1256654	identical_file
+19_cases	case subset rule	L24	GSM150205	GSM1256657	identical_file
+19_cases	case subset rule	L25	GSM150207	GSM1256661	identical_file
+19_cases	case subset rule	L26	GSM150211	GSM1256668	identical_file
+19_cases	case subset rule	L27	GSM150212	GSM1256656	identical_file
+19_cases	case subset rule	L28	GSM150213	GSM1256658	identical_file
+19_cases	case subset rule	L29	GSM150214	GSM1256659	identical_file
+19_cases	case subset rule	L30	GSM150215	GSM1256662	identical_file
+19_cases	case subset rule	L31	GSM150216	GSM1256665	identical_file
+19_cases	case subset rule	L32	GSM150217	GSM1256669	identical_file
+19_cases	case subset rule	L33	GSM150218	GSM1256670	identical_file
+19_cases	case subset rule	L34	GSM150219	GSM1256671	identical_file
+20_complete	all Cook links	L01	GSM109814	GSM150197	same_scan_supported
+20_complete	all Cook links	L02	GSM109815	GSM150198	same_scan_supported
+20_complete	all Cook links	L02	GSM109815	GSM1256770	same_scan_supported
+20_complete	all Cook links	L03	GSM109816	GSM150199	same_scan_supported
+20_complete	all Cook links	L03	GSM109816	GSM1256771	same_scan_supported
+20_complete	all Cook links	L04	GSM109817	GSM150201	same_scan_supported
+20_complete	all Cook links	L04	GSM109817	GSM1256772	same_scan_supported
+20_complete	all Cook links	L05	GSM109820	GSM150208	same_scan_supported
+20_complete	all Cook links	L06	GSM109821	GSM150209	same_scan_supported
+20_complete	all Cook links	L07	GSM109822	GSM150210	same_scan_supported
+20_complete	all Cook links	L08	GSM109824	GSM150220	same_scan_supported
+20_complete	all Cook links	L09	GSM109825	GSM150221	same_scan_supported
+20_complete	all Cook links	L10	GSM109826	GSM150222	same_scan_supported
+20_complete	all Cook links	L11	GSM109827	GSM150223	same_scan_supported
+20_complete	all Cook links	L12	GSM109828	GSM150224	same_scan_supported
+20_complete	all Cook links	L12	GSM109828	GSM1256766	same_scan_supported
+20_complete	all Cook links	L13	GSM109829	GSM150225	same_scan_supported
+20_complete	all Cook links	L13	GSM109829	GSM1256767	same_scan_supported
+20_complete	all Cook links	L14	GSM109830	GSM150226	same_scan_supported
+20_complete	all Cook links	L14	GSM109830	GSM1256768	same_scan_supported
+20_complete	all Cook links	L15	GSM109831	GSM150227	same_scan_supported
+20_complete	all Cook links	L15	GSM109831	GSM1256769	same_scan_supported
+20_complete	all Cook links	L16	GSM150190	GSM1256666	identical_file
+20_complete	all Cook links	L17	GSM150191	GSM1256655	identical_file
+20_complete	all Cook links	L18	GSM150193	GSM1256660	identical_file
+20_complete	all Cook links	L19	GSM150194	GSM1256663	identical_file
+20_complete	all Cook links	L20	GSM150195	GSM1256664	identical_file
+20_complete	all Cook links	L02	GSM150198	GSM1256770	identical_file
+20_complete	all Cook links	L03	GSM150199	GSM1256771	identical_file
+20_complete	all Cook links	L04	GSM150201	GSM1256772	identical_file
+20_complete	all Cook links	L21	GSM150202	GSM1256667	identical_file
+20_complete	all Cook links	L22	GSM150203	GSM1256653	identical_file
+20_complete	all Cook links	L23	GSM150204	GSM1256654	identical_file
+20_complete	all Cook links	L24	GSM150205	GSM1256657	identical_file
+20_complete	all Cook links	L25	GSM150207	GSM1256661	identical_file
+20_complete	all Cook links	L26	GSM150211	GSM1256668	identical_file
+20_complete	all Cook links	L27	GSM150212	GSM1256656	identical_file
+20_complete	all Cook links	L28	GSM150213	GSM1256658	identical_file
+20_complete	all Cook links	L29	GSM150214	GSM1256659	identical_file
+20_complete	all Cook links	L30	GSM150215	GSM1256662	identical_file
+20_complete	all Cook links	L31	GSM150216	GSM1256665	identical_file
+20_complete	all Cook links	L32	GSM150217	GSM1256669	identical_file
+20_complete	all Cook links	L33	GSM150218	GSM1256670	identical_file
+20_complete	all Cook links	L34	GSM150219	GSM1256671	identical_file
+20_complete	all Cook links	L12	GSM150224	GSM1256766	identical_file
+20_complete	all Cook links	L13	GSM150225	GSM1256767	identical_file
+20_complete	all Cook links	L14	GSM150226	GSM1256768	identical_file
+20_complete	all Cook links	L15	GSM150227	GSM1256769	identical_file
+20_training	internal only	L02	GSM109815	GSM1256770	same_scan_supported
+20_training	internal only	L03	GSM109816	GSM1256771	same_scan_supported
+20_training	internal only	L04	GSM109817	GSM1256772	same_scan_supported
+20_training	internal only	L12	GSM109828	GSM1256766	same_scan_supported
+20_training	internal only	L13	GSM109829	GSM1256767	same_scan_supported
+20_training	internal only	L14	GSM109830	GSM1256768	same_scan_supported
+20_training	internal only	L15	GSM109831	GSM1256769	same_scan_supported
+20_4888_test	part of 41	L01	GSM109814	GSM150197	same_scan_supported
+20_4888_test	part of 41	L02	GSM109815	GSM150198	same_scan_supported
+20_4888_test	part of 41	L03	GSM109816	GSM150199	same_scan_supported
+20_4888_test	part of 41	L04	GSM109817	GSM150201	same_scan_supported
+20_4888_test	part of 41	L05	GSM109820	GSM150208	same_scan_supported
+20_4888_test	part of 41	L06	GSM109821	GSM150209	same_scan_supported
+20_4888_test	part of 41	L07	GSM109822	GSM150210	same_scan_supported
+20_4888_test	part of 41	L08	GSM109824	GSM150220	same_scan_supported
+20_4888_test	part of 41	L09	GSM109825	GSM150221	same_scan_supported
+20_4888_test	part of 41	L10	GSM109826	GSM150222	same_scan_supported
+20_4888_test	part of 41	L11	GSM109827	GSM150223	same_scan_supported
+20_4888_test	part of 41	L12	GSM109828	GSM150224	same_scan_supported
+20_4888_test	part of 41	L13	GSM109829	GSM150225	same_scan_supported
+20_4888_test	part of 41	L14	GSM109830	GSM150226	same_scan_supported
+20_4888_test	part of 41	L15	GSM109831	GSM150227	same_scan_supported
+20_51981_test	part of 41	L16	GSM150190	GSM1256666	identical_file
+20_51981_test	part of 41	L17	GSM150191	GSM1256655	identical_file
+20_51981_test	part of 41	L18	GSM150193	GSM1256660	identical_file
+20_51981_test	part of 41	L19	GSM150194	GSM1256663	identical_file
+20_51981_test	part of 41	L20	GSM150195	GSM1256664	identical_file
+20_51981_test	part of 41	L02	GSM150198	GSM1256770	identical_file
+20_51981_test	part of 41	L03	GSM150199	GSM1256771	identical_file
+20_51981_test	part of 41	L04	GSM150201	GSM1256772	identical_file
+20_51981_test	part of 41	L21	GSM150202	GSM1256667	identical_file
+20_51981_test	part of 41	L22	GSM150203	GSM1256653	identical_file
+20_51981_test	part of 41	L23	GSM150204	GSM1256654	identical_file
+20_51981_test	part of 41	L24	GSM150205	GSM1256657	identical_file
+20_51981_test	part of 41	L25	GSM150207	GSM1256661	identical_file
+20_51981_test	part of 41	L26	GSM150211	GSM1256668	identical_file
+20_51981_test	part of 41	L27	GSM150212	GSM1256656	identical_file
+20_51981_test	part of 41	L28	GSM150213	GSM1256658	identical_file
+20_51981_test	part of 41	L29	GSM150214	GSM1256659	identical_file
+20_51981_test	part of 41	L30	GSM150215	GSM1256662	identical_file
+20_51981_test	part of 41	L31	GSM150216	GSM1256665	identical_file
+20_51981_test	part of 41	L32	GSM150217	GSM1256669	identical_file
+20_51981_test	part of 41	L33	GSM150218	GSM1256670	identical_file
+20_51981_test	part of 41	L34	GSM150219	GSM1256671	identical_file
+20_51981_test	part of 41	L12	GSM150224	GSM1256766	identical_file
+20_51981_test	part of 41	L13	GSM150225	GSM1256767	identical_file
+20_51981_test	part of 41	L14	GSM150226	GSM1256768	identical_file
+20_51981_test	part of 41	L15	GSM150227	GSM1256769	identical_file
+02_09_phase_scenario	rule only, no historic roster	L26	GSM150211	GSM1256668	identical_file
+02_09_phase_scenario	rule only, no historic roster	L27	GSM150212	GSM1256656	identical_file
+02_09_phase_scenario	rule only, no historic roster	L28	GSM150213	GSM1256658	identical_file
+02_09_phase_scenario	rule only, no historic roster	L29	GSM150214	GSM1256659	identical_file
+02_09_phase_scenario	rule only, no historic roster	L30	GSM150215	GSM1256662	identical_file
+02_09_phase_scenario	rule only, no historic roster	L31	GSM150216	GSM1256665	identical_file
+02_09_phase_scenario	rule only, no historic roster	L32	GSM150217	GSM1256669	identical_file
+02_09_phase_scenario	rule only, no historic roster	L33	GSM150218	GSM1256670	identical_file
+02_09_phase_scenario	rule only, no historic roster	L34	GSM150219	GSM1256671	identical_file
+02_09_phase_scenario	rule only, no historic roster	L12	GSM150224	GSM1256766	identical_file
+02_09_phase_scenario	rule only, no historic roster	L13	GSM150225	GSM1256767	identical_file
+02_09_phase_scenario	rule only, no historic roster	L14	GSM150226	GSM1256768	identical_file
+02_09_phase_scenario	rule only, no historic roster	L15	GSM150227	GSM1256769	identical_file
+32_36_phase_scenario	conditional controls	L01	GSM109814	GSM150197	same_scan_supported
+32_36_phase_scenario	conditional controls	L02	GSM109815	GSM150198	same_scan_supported
+32_36_phase_scenario	conditional controls	L03	GSM109816	GSM150199	same_scan_supported
+32_36_phase_scenario	conditional controls	L04	GSM109817	GSM150201	same_scan_supported
+32_36_phase_scenario	conditional controls	L05	GSM109820	GSM150208	same_scan_supported
+32_36_phase_scenario	conditional controls	L06	GSM109821	GSM150209	same_scan_supported
+32_36_phase_scenario	conditional controls	L07	GSM109822	GSM150210	same_scan_supported
+32_36_phase_scenario	conditional controls	L08	GSM109824	GSM150220	same_scan_supported
+32_36_phase_scenario	conditional controls	L09	GSM109825	GSM150221	same_scan_supported
+32_36_phase_scenario	conditional controls	L10	GSM109826	GSM150222	same_scan_supported
+32_36_phase_scenario	conditional controls	L11	GSM109827	GSM150223	same_scan_supported
+32_36_phase_scenario	conditional controls	L12	GSM109828	GSM150224	same_scan_supported
+32_36_phase_scenario	conditional controls	L13	GSM109829	GSM150225	same_scan_supported
+32_36_phase_scenario	conditional controls	L14	GSM109830	GSM150226	same_scan_supported
+32_36_phase_scenario	conditional controls	L15	GSM109831	GSM150227	same_scan_supported

@@ -1,0 +1,3 @@
+endpoint	observed_max	ge	B	add_one_p
+pooled	0.7145862552594671	4	199	0.025
+macro_date	0.7761497326203208	0	199	0.005

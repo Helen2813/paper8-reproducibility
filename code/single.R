@@ -1,0 +1,49 @@
+# Process one CEL at a time. Index lists are constant platform information only.
+suppressPackageStartupMessages({library(affy);library(hgu133plus2cdf);library(matrixStats)})
+roster=readLines('roster.txt')
+stopifnot(length(roster)==216,!anyDuplicated(roster))
+dir.create('fast',showWarnings=FALSE)
+initial=ReadAffy(filenames=paste0('cel/',roster[1],'.CEL'))
+ids=featureNames(initial)
+pmidx=indexProbes(initial,'pm');mmidx=indexProbes(initial,'mm')
+stopifnot(length(ids)==54675,all(ids%in%names(pmidx)),all(ids%in%names(mmidx)))
+pmu=unique(unlist(pmidx,use.names=FALSE)); mmu=unique(unlist(mmidx,use.names=FALSE)); mmu=mmu[!is.na(mmu)]
+pos=c(pmu,mmu)
+xx=as.integer((pos-1)%%1164+1);yy=as.integer((pos-1)%/%1164+1)
+stopifnot(nrow(initial)==1164,ncol(initial)==1164,all(lengths(pmidx[ids])==lengths(mmidx[ids])))
+L=split(seq_along(ids),lengths(pmidx[ids]))
+print(lengths(L))
+P=lapply(L,function(i)matrix(unlist(pmidx[ids[i]],use.names=FALSE),nrow=length(i),byrow=TRUE))
+M=lapply(L,function(i)matrix(unlist(mmidx[ids[i]],use.names=FALSE),nrow=length(i),byrow=TRUE))
+stopifnot(!anyNA(unlist(P)),!anyNA(unlist(M)))
+writeLines(ids,'fast/probes.txt')
+biw=function(x){
+ med=matrixStats::rowMedians(x);v=x-med
+ u=v/(5*matrixStats::rowMedians(abs(v))+1e-4)
+ w=pmax(1-u*u,0)^2
+ rowSums(w*x)/rowSums(w)
+}
+one=function(g){
+ out=paste0('fast/',g,'.bin')
+ if(file.exists(out)&&file.size(out)==8*length(ids))return(g)
+ raw=ReadAffy(filenames=paste0('cel/',g,'.CEL'))
+ stopifnot(identical(cdfName(initial),cdfName(raw)),length(raw)==1)
+ v=as.double(intensity(raw));stopifnot(length(v)==1164^2,all(is.finite(v)))
+ v[pos]=.C('affy_background_adjust_R',as.double(v[pos]),xx,yy,as.integer(length(pos)),1L,1164L,1164L,16L,PACKAGE='affy')[[1]]
+ sig=numeric(length(ids))
+ for(j in seq_along(L)){
+   pm=matrix(v[P[[j]]],nrow=length(L[[j]]));mm=matrix(v[M[[j]]],nrow=length(L[[j]]))
+   sb=biw(log2(pm)-log2(mm))
+   replace=mm>=pm
+   im=pm/2^ifelse(sb>.03,sb,.03/(1+(.03-sb)/10))
+   mm[replace]=im[replace]
+   sig[L[[j]]]=2^biw(log2(pmax(pm-mm,2^(-20))))
+ }
+ z=sig*(500/mean(sig,trim=.02));stopifnot(all(is.finite(z)),all(z>0))
+ tmp=paste0(out,'.tmp');writeBin(as.double(z),tmp,endian='little')
+ stopifnot(file.rename(tmp,out));g
+}
+writeLines(capture.output(sessionInfo()),'session_R.txt')
+print(system.time(print(one(roster[1]))))
+results=parallel::mclapply(roster,one,mc.cores=as.integer(Sys.getenv("P8_WORKERS","3")))
+stopifnot(identical(unname(unlist(results)),roster))

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this software release by its version-specific DOI and cite the associated study separately."
+type: software
+title: "Endometriosis microarray classifier audit: measurement overlap, batch correction and validation"
+authors:
+  - family-names: "Krikun"
+    given-names: "Elena"
+version: "2.0.0"
+license: MIT
+repository-code: "https://github.com/Helen2813/paper8-reproducibility"
+abstract: "Reproducibility software for checking scan overlap, outcome-informed batch correction, and evaluation of endometriosis classifiers. The package includes accession crosswalks and derived scores. The MIT license covers original software and documentation only. Source-derived data retain their applicable terms."
+keywords:
+  - endometriosis
+  - microarrays
+  - reproducibility
+  - data leakage

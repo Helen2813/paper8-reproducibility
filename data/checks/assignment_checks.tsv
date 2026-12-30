@@ -1,0 +1,4 @@
+layout	family	roster	unique_assignments	labels_checked	canonical_sha256	protocol_match	reference
+FULL179	WITHIN_BATCH	179	199	35621	2c8db0fcb5ca7cb00cae181f57f1d6816aa5d81153dd643020f9841c8b5184d9	yes	v366 labels
+FULL179	WITHIN_BATCH_PHASE	179	199	35621	266e219743c2e6a70216bb4df4a25646b4315d0dcd7ef87e096c0c670e184c4a	yes	v366 labels
+DEDUP153	WITHIN_BATCH	153	199	30447	0c37c71ccf861898f732fc06403ede88357a8ce6f67197a18f90ab93d266323c	yes	v369 seeded within-batch shuffle

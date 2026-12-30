@@ -1,0 +1,19 @@
+set	scope	IDs	GSE4888	GSE51981	GSE6364	pairs	unique_matched_6364	cases_matched_6364	controls_matched_6364
+12_Table_2.XLSX	immune list	203	0	90	25	10	10	8	2
+12_Table_3.XLSX	matrix header	309	0	148	37	26	26	19	7
+17_10815_2023_2769_MOESM5_ESM.xls	immune only, no test list	116	0	91	0	0	0	0	0
+19_Table_3.xlsx	matrix	205	0	148	37	26	26	19	7
+26_medi-104-e42816-s001.xlsx	inventory	75	0	36	17	13	13	9	4
+26_medi-104-e42816-s004.xlsx	pooled list	53	0	36	17	13	13	9	4
+42_peerj-08-10171-s001.xlsx	post-exclusion	69	12	0	37	0	0	0	0
+8_aging-12-202163-s002.docx	pre-exclusion	200	0	111	28	26	26	19	7
+12_stage	stage III-IV	62	0	28	10	6	6	6	0
+17_immune_vs_full_test	hypothetical test added	153	0	91	37	16	16	9	7
+17_case_universe	bound inputs	114	0	77	37	19	19	19	0
+19_cases	case subset rule	98	0	77	21	19	19	19	0
+20_complete	all Cook links	216	15	144	37	48	34	19	15
+20_training	internal only	179	15	144	0	7	0	0	0
+20_4888_test	part of 41	52	15	0	37	15	15	0	15
+20_51981_test	part of 41	181	0	144	37	26	26	19	7
+02_09_phase_scenario	rule only, no historic roster	53	0	36	17	13	13	9	4
+32_36_phase_scenario	conditional controls	37	21	0	16	15	15	0	15

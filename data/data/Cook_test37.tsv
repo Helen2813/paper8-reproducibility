@@ -1,0 +1,38 @@
+test	matched_training_records	matching_file	other_matching_scan	phase_concordant_links	title_code_comparison_4888	specimen_link	donor_link
+GSM150190	1	GSM1256666		1	no matching code	unverified	unverified
+GSM150191	1	GSM1256655		1	no matching code	unverified	unverified
+GSM150192	0			0	no matching code	unverified	unverified
+GSM150193	1	GSM1256660		1	no matching code	unverified	unverified
+GSM150194	1	GSM1256663		1	no matching code	unverified	unverified
+GSM150195	1	GSM1256664		1	no matching code	unverified	unverified
+GSM150196	0			0	no matching code	unverified	unverified
+GSM150197	1		GSM109814	1	agrees	unverified	unverified
+GSM150198	2	GSM1256770	GSM109815	2	agrees	unverified	unverified
+GSM150199	2	GSM1256771	GSM109816	2	agrees	unverified	unverified
+GSM150201	2	GSM1256772	GSM109817	2	agrees	unverified	unverified
+GSM150202	1	GSM1256667		1	no matching code	unverified	unverified
+GSM150203	1	GSM1256653		1	no matching code	unverified	unverified
+GSM150204	1	GSM1256654		1	no matching code	unverified	unverified
+GSM150205	1	GSM1256657		1	no matching code	unverified	unverified
+GSM150206	0			0	no matching code	unverified	unverified
+GSM150207	1	GSM1256661		1	no matching code	unverified	unverified
+GSM150208	1		GSM109820	1	agrees	unverified	unverified
+GSM150209	1		GSM109821	1	agrees	unverified	unverified
+GSM150210	1		GSM109822	1	agrees	unverified	unverified
+GSM150211	1	GSM1256668		1	no matching code	unverified	unverified
+GSM150212	1	GSM1256656		1	no matching code	unverified	unverified
+GSM150213	1	GSM1256658		1	no matching code	unverified	unverified
+GSM150214	1	GSM1256659		1	no matching code	unverified	unverified
+GSM150215	1	GSM1256662		1	no matching code	unverified	unverified
+GSM150216	1	GSM1256665		1	no matching code	unverified	unverified
+GSM150217	1	GSM1256669		1	no matching code	unverified	unverified
+GSM150218	1	GSM1256670		1	no matching code	unverified	unverified
+GSM150219	1	GSM1256671		1	no matching code	unverified	unverified
+GSM150220	1		GSM109824	1	agrees	unverified	unverified
+GSM150221	1		GSM109825	1	agrees	unverified	unverified
+GSM150222	1		GSM109826	1	agrees	unverified	unverified
+GSM150223	1		GSM109827	1	agrees	unverified	unverified
+GSM150224	2	GSM1256766	GSM109828	2	agrees	unverified	unverified
+GSM150225	2	GSM1256767	GSM109829	2	agrees	unverified	unverified
+GSM150226	2	GSM1256768	GSM109830	2	agrees	unverified	unverified
+GSM150227	2	GSM1256769	GSM109831	2	agrees	unverified	unverified

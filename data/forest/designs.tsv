@@ -1,0 +1,7 @@
+split	omit	n	cases	controls	GSE25628	GSE6364
+full	none	59	37	22	22	37
+full	ectopic	51	29	22	14	37
+full	eutopic	51	29	22	14	37
+drop_exact	none	33	18	15	22	11
+drop_exact	ectopic	25	10	15	14	11
+drop_exact	eutopic	25	10	15	14	11

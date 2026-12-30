@@ -1,0 +1,5 @@
+task	n	days	eligible_arrays	mixed_days	eligible_endo	eligible_controls	excluded_arrays	single_class_days	pairs
+ENDO_vs_ALL	148	17	125	9	60	65	23	8	400
+ENDO_vs_OTHER	114	15	91	6	54	37	23	9	338
+ENDO_vs_NUPP	111	17	42	4	14	28	69	13	62
+ENDO_vs_OTHER_2009_ONLY	77	5	77	5	46	31	0	0	290

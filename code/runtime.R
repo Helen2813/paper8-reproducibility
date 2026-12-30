@@ -1,0 +1,6 @@
+pkgs=c('affy','hgu133plus2cdf','sva','matrixStats')
+versions=vapply(pkgs,function(p) as.character(packageVersion(p)),character(1))
+writeLines(c(paste0('R=',getRversion()),paste0(pkgs,'=',versions)))
+stopifnot(getRversion()=='4.4.3',versions[['affy']]=='1.84.0',versions[['sva']]=='3.54.0',versions[['hgu133plus2cdf']]=='2.18.0')
+invisible(lapply(pkgs,loadNamespace))
+print(sessionInfo())

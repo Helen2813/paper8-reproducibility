@@ -1,0 +1,49 @@
+group	A	series_A	Cook_A	B	series_B	Cook_B	evidence	DAT_match	n_cells	exact_cells	maximum_difference	same_title_code	specimen_identity	donor_identity
+L01	GSM109814	GSE4888	TRAIN179	GSM150197	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L02	GSM109815	GSE4888	TRAIN179	GSM150198	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L02	GSM109815	GSE4888	TRAIN179	GSM1256770	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L03	GSM109816	GSE4888	TRAIN179	GSM150199	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L03	GSM109816	GSE4888	TRAIN179	GSM1256771	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L04	GSM109817	GSE4888	TRAIN179	GSM150201	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L04	GSM109817	GSE4888	TRAIN179	GSM1256772	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L05	GSM109820	GSE4888	TRAIN179	GSM150208	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L06	GSM109821	GSE4888	TRAIN179	GSM150209	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L07	GSM109822	GSE4888	TRAIN179	GSM150210	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L08	GSM109824	GSE4888	TRAIN179	GSM150220	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L09	GSM109825	GSE4888	TRAIN179	GSM150221	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L10	GSM109826	GSE4888	TRAIN179	GSM150222	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L11	GSM109827	GSE4888	TRAIN179	GSM150223	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L12	GSM109828	GSE4888	TRAIN179	GSM150224	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L12	GSM109828	GSE4888	TRAIN179	GSM1256766	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L13	GSM109829	GSE4888	TRAIN179	GSM150225	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L13	GSM109829	GSE4888	TRAIN179	GSM1256767	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L14	GSM109830	GSE4888	TRAIN179	GSM150226	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L14	GSM109830	GSE4888	TRAIN179	GSM1256768	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L15	GSM109831	GSE4888	TRAIN179	GSM150227	GSE6364	TEST37	same_scan_supported	1	1354896	1354896	0.0	1	not_independently_verified	not_independently_verified
+L15	GSM109831	GSE4888	TRAIN179	GSM1256769	GSE51981	TRAIN179	same_scan_supported	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L16	GSM150190	GSE6364	TEST37	GSM1256666	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L17	GSM150191	GSE6364	TEST37	GSM1256655	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L18	GSM150193	GSE6364	TEST37	GSM1256660	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L19	GSM150194	GSE6364	TEST37	GSM1256663	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L20	GSM150195	GSE6364	TEST37	GSM1256664	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L02	GSM150198	GSE6364	TEST37	GSM1256770	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L03	GSM150199	GSE6364	TEST37	GSM1256771	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L04	GSM150201	GSE6364	TEST37	GSM1256772	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L21	GSM150202	GSE6364	TEST37	GSM1256667	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L22	GSM150203	GSE6364	TEST37	GSM1256653	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L23	GSM150204	GSE6364	TEST37	GSM1256654	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L24	GSM150205	GSE6364	TEST37	GSM1256657	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L25	GSM150207	GSE6364	TEST37	GSM1256661	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L26	GSM150211	GSE6364	TEST37	GSM1256668	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L27	GSM150212	GSE6364	TEST37	GSM1256656	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L28	GSM150213	GSE6364	TEST37	GSM1256658	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L29	GSM150214	GSE6364	TEST37	GSM1256659	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L30	GSM150215	GSE6364	TEST37	GSM1256662	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L31	GSM150216	GSE6364	TEST37	GSM1256665	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L32	GSM150217	GSE6364	TEST37	GSM1256669	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L33	GSM150218	GSE6364	TEST37	GSM1256670	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L34	GSM150219	GSE6364	TEST37	GSM1256671	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L12	GSM150224	GSE6364	TEST37	GSM1256766	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L13	GSM150225	GSE6364	TEST37	GSM1256767	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L14	GSM150226	GSE6364	TEST37	GSM1256768	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified
+L15	GSM150227	GSE6364	TEST37	GSM1256769	GSE51981	TRAIN179	identical_file	1	1354896	1354896	0.0		not_independently_verified	not_independently_verified

@@ -1,0 +1,12 @@
+filename	sha256	source
+GSE25628_RAW.tar	294cdd1c49d3302d698e5777a5f6c068b69596cbdc913b1c0637af38d86106d7	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25628/suppl/GSE25628_RAW.tar
+GSE25628_series_matrix.txt.gz	3d77aae9769afb1f4bb1d03e2bc73fbab4ccc52ac5cd0f0945e4c0224fcca089	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE25nnn/GSE25628/matrix/GSE25628_series_matrix.txt.gz
+GSE29981_RAW.tar	13edc8d05df145104e79b8ede0034ff2b6a44f7499fd3ae523c291686df3835c	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29981/suppl/GSE29981_RAW.tar
+GSE29981_series_matrix.txt.gz	8ef12087a309b69d85d0f46b43318e92db8a325bea19b32795439cb480e9c3cf	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE29nnn/GSE29981/matrix/GSE29981_series_matrix.txt.gz
+GSE4888_RAW.tar	075795668669acda94170d22021cb564181b33467f80b99a296ebdbaca99e185	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE4nnn/GSE4888/suppl/GSE4888_RAW.tar
+GSE4888_series_matrix.txt.gz	99e3674ae077088b3cf22ede2f05403c2510b6c39855acd470ab56c50dde4e3d	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE4nnn/GSE4888/matrix/GSE4888_series_matrix.txt.gz
+GSE51981_RAW.tar	67b4ece9dafbf84ed59798245df56e27673c6d1ac153c6f3781762dd793781a2	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51981/suppl/GSE51981_RAW.tar
+GSE51981_series_matrix.txt.gz	810e560c2b10dabb2f92dde03f64a2f9af4d72d51360f29c102569942dd84211	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE51nnn/GSE51981/matrix/GSE51981_series_matrix.txt.gz
+GSE6364_RAW.tar	3bb95f6543721bd9782acc070ccb074e48b930ceb35a79fdd91f029c28451b97	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6364/suppl/GSE6364_RAW.tar
+GSE6364_series_matrix.txt.gz	b96db29937984402dc4fd13efdf6c609d1b58c007d11336a533fef1c86ccf7da	https://ftp.ncbi.nlm.nih.gov/geo/series/GSE6nnn/GSE6364/matrix/GSE6364_series_matrix.txt.gz
+ann.tsv	2406a099e6c8d325223738e6d20d780ba18dd5d4de413066970742e2a16e0dba	https://raw.githubusercontent.com/fogg-lab/characterizing-ecm-transcriptome-of-endometriosis/df538583652d3359d71959437837ea3e0d1195e6/data_prep/metadata/probe_maps/hsapiens_affy_hg_u133_plus_2.tsv
